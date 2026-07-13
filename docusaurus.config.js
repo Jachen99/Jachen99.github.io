@@ -8,14 +8,14 @@ import {themes as prismThemes} from 'prism-react-renderer';
 /** @type {import('@docusaurus/types').Config} */
 const config = {
     // 网站标题
-    title: '软件一班季同学的世界',
+    title: '季冠臣 · 个人数字名片',
     // 网站副标题
-    tagline: 'do the littllllllllle things well : )',
+    tagline: '高级 Java 后端工程师 · AI 工程方向',
     // 网站的 favicon 图标路径
     favicon: 'img/favicon.ico',
 
     // 设置站点的生产 URL
-    url: 'https://jachen99.github.io',
+    url: 'https://blog.jiguanchen.space',
     // 设置网站的基本路径
     baseUrl: '/',
 
@@ -73,7 +73,7 @@ const config = {
 
 
     themeConfig: {
-        metadata: [{name: 'keywords', content: '个人博客, 技术分享, Java, Spring, Redis, ES, Docusaurus'}],
+        metadata: [{name: 'keywords', content: '季冠臣, Java 后端工程师, AI 工程, 搜索, Elasticsearch, 数据工程, 个人简历'}],
         tableOfContents: {
           minHeadingLevel: 2,
           maxHeadingLevel: 4,
@@ -115,7 +115,7 @@ const config = {
 
         // 配置浅色和暗黑模式
         colorMode: {
-            defaultMode: 'dark', // 默认深色模式
+                defaultMode: 'light', // 默认清新浅色模式
             disableSwitch: false, // 允许用户切换配色模式
             respectPrefersColorScheme: true, // 遵循用户系统的配色偏好
         },
@@ -123,7 +123,7 @@ const config = {
         image: 'img/docusaurus-social-card.jpg',
         // 导航栏配置
         navbar: {
-            title: '我的空间', // 导航栏标题
+            title: 'JGC / DIGITAL SELF', // 导航栏标题
             logo: {
                 alt: 'My Site Logo', // Logo 的替代文本
                 src: 'img/logo.svg', // Logo 路径
@@ -133,14 +133,11 @@ const config = {
                     type: 'search',
                     position: 'right',
                 },
-                {
-                    type: 'docSidebar',
-                    sidebarId: 'tutorialSidebar',
-                    position: 'right',
-                    label: '随笔',
-                },
-                {to: '/blog/tags', label: '博客', position: 'right'}, // 导航到博客的标签页
-                // {to: '/docs/friends', label: '友链', position: 'right'},
+                    {href: '/#about', label: '关于我', position: 'right'},
+                    {href: '/#skills', label: '能力矩阵', position: 'right'},
+                    {href: '/#human', label: '生活之外', position: 'right'},
+                    {href: '/#notes', label: '精选随笔', position: 'right'},
+                    {to: '/blog', label: '博客库', position: 'right'},
                 {
                     href: 'https://github.com/Jachen99/Jachen99.github.io',
                     label: 'GitHub',
@@ -153,24 +150,28 @@ const config = {
             style: 'dark', // 页脚样式，支持 `dark` 和 `light`
             links: [
                 {
-                    title: '文档',
+                        title: '这里是我',
                     items: [
                         {
-                            label: '随笔',
-                            to: '/docs/intro',
+                                label: '能力矩阵',
+                                href: '/#skills',
+                            },
+                            {
+                                label: '生活之外',
+                                href: '/#human',
                         },
                     ],
                 },
                 {
-                    title: '社区',
+                        title: '继续探索',
                     items: [
                         {
-                            label: '我的微博',
-                            href: 'https://weibo.com/u/5489560765',
+                                label: '精选随笔',
+                                href: '/#notes',
                         },
                         {
-                            label: 'CSDN',
-                            href: 'https://blog.csdn.net/m0_46464597?type=blog',
+                                label: '完整博客库',
+                                to: '/blog',
                         },
                     ],
                 },
@@ -178,27 +179,14 @@ const config = {
                     title: '更多',
                     items: [
                         {
-                            label: '我的博客',
-                            to: '/blog',
-                        },
-                        {
-                            label: '友链',
-                            to: '/docs/friends',
-                        },
-                        {
-                            label: 'follow me on GitHub',
-                            href: 'https://github.com/Jachen99',
+                                label: 'GitHub',
+                                href: 'https://github.com/Jachen99',
                         },
                     ],
                 },
             ],
             copyright: `
-                <img src="/img/logo.svg" alt="Logo" style="height: 38px; vertical-align: middle;" />
-                    © ${new Date().getFullYear()} jachen99.github.io, Inc. Built with 
-                <a href="https://docusaurus.io/" target="_blank" style="text-decoration: none;">Docusaurus</a>.
-                <a href="https://notbyai.fyi/cn/" target="_blank">
-                    <img src="/img/noai.svg" alt="No AI" style="height: 50px; vertical-align: middle; float: right;" />
-                </a>
+                © ${new Date().getFullYear()} 季冠臣 · 保持好奇，持续构建。
             `,
         },
         // Prism 代码高亮配置

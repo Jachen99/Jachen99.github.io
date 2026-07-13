@@ -1,30 +1,107 @@
-/**
- * Any CSS included here will be global. The classic template
- * bundles Infima by default. Infima is a CSS framework designed to
- * work well for content-centric websites.
- */
-
-/* You can override the default Infima variables here. */
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
+  --ifm-color-primary: #6576d7;
+  --ifm-color-primary-dark: #5265ce;
+  --ifm-color-primary-darker: #495dc9;
+  --ifm-color-primary-darkest: #3446ad;
+  --ifm-color-primary-light: #7887df;
+  --ifm-color-primary-lighter: #8290e2;
+  --ifm-color-primary-lightest: #a6afea;
+  --ifm-heading-font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --ifm-font-family-base: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
   --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --ifm-navbar-height: 60px;
+  --docusaurus-highlighted-code-line-bg: rgba(101, 118, 215, .1);
+
+  --jgc-page-bg: #f9fbfa;
+  --jgc-soft-bg: #f2f7f4;
+  --jgc-surface: rgba(255, 255, 255, .86);
+  --jgc-surface-glass: rgba(255, 255, 255, .62);
+  --jgc-text: #253142;
+  --jgc-muted: #6f7d89;
+  --jgc-soft-text: #a3adb5;
+  --jgc-border: rgba(59, 88, 89, .12);
+  --jgc-border-strong: rgba(101, 118, 215, .28);
+  --jgc-accent: #7ccfb0;
+  --jgc-accent-strong: #5c6fd0;
+  --jgc-accent-soft: rgba(124, 207, 176, .15);
+  --jgc-accent-shadow: rgba(92, 111, 208, .25);
+  --jgc-grid: rgba(93, 123, 116, .07);
+  --jgc-mint-glow: rgba(176, 233, 212, .36);
+  --jgc-lilac-glow: rgba(206, 204, 247, .34);
+  --jgc-peach-glow: rgba(255, 218, 198, .25);
+  --jgc-shadow: 0 12px 42px rgba(67, 83, 89, .07);
+  --jgc-shadow-hover: 0 20px 50px rgba(67, 83, 89, .13);
+  --jgc-shadow-xl: 0 30px 80px rgba(62, 77, 101, .16);
+  --jgc-tag-bg: rgba(244, 248, 247, .9);
+  --jgc-tag-text: #6d7b7c;
+  --jgc-quote-bg: linear-gradient(145deg, #f7f1ff, #eff9f5);
+  --jgc-quote-mark: rgba(119, 104, 203, .12);
+  --jgc-featured-bg: linear-gradient(145deg, rgba(237, 249, 244, .95), rgba(246, 243, 255, .95));
+
+  --jgc-avatar-bg: linear-gradient(145deg, #edf9f5, #eeeefe 60%, #fff5ef);
+  --jgc-avatar-ink: #35415c;
+  --jgc-avatar-muted: #778397;
+  --jgc-avatar-line: rgba(79, 93, 132, .14);
+  --jgc-avatar-line-strong: rgba(87, 104, 161, .25);
+  --jgc-avatar-accent: #727bdc;
+  --jgc-avatar-node: rgba(255, 255, 255, .82);
+  --jgc-avatar-card: rgba(255, 255, 255, .76);
+  --jgc-avatar-shadow: rgba(62, 74, 115, .14);
+  --jgc-avatar-accent-shadow: rgba(85, 92, 193, .28);
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+  --ifm-color-primary: #9ea9ff;
+  --ifm-color-primary-dark: #7f8eff;
+  --ifm-color-primary-darker: #7080ff;
+  --ifm-color-primary-darkest: #4358ff;
+  --ifm-color-primary-light: #bdc4ff;
+  --ifm-color-primary-lighter: #ccd1ff;
+  --ifm-color-primary-lightest: #fafaff;
+  --docusaurus-highlighted-code-line-bg: rgba(126, 145, 245, .15);
+  --jgc-page-bg: #11151d;
+  --jgc-soft-bg: #161c25;
+  --jgc-surface: rgba(27, 34, 45, .88);
+  --jgc-surface-glass: rgba(30, 37, 49, .72);
+  --jgc-text: #edf2f5;
+  --jgc-muted: #a1adba;
+  --jgc-soft-text: #687483;
+  --jgc-border: rgba(202, 218, 224, .11);
+  --jgc-border-strong: rgba(151, 163, 245, .35);
+  --jgc-accent: #71cdb0;
+  --jgc-accent-strong: #a4adff;
+  --jgc-accent-soft: rgba(113, 205, 176, .12);
+  --jgc-accent-shadow: rgba(97, 111, 220, .24);
+  --jgc-grid: rgba(198, 220, 214, .045);
+  --jgc-mint-glow: rgba(55, 126, 107, .18);
+  --jgc-lilac-glow: rgba(87, 87, 166, .18);
+  --jgc-peach-glow: rgba(149, 87, 69, .10);
+  --jgc-shadow: 0 12px 42px rgba(0, 0, 0, .18);
+  --jgc-shadow-hover: 0 20px 55px rgba(0, 0, 0, .32);
+  --jgc-shadow-xl: 0 30px 85px rgba(0, 0, 0, .34);
+  --jgc-tag-bg: rgba(255, 255, 255, .04);
+  --jgc-tag-text: #a9b6bf;
+  --jgc-quote-bg: linear-gradient(145deg, #201f34, #182b28);
+  --jgc-quote-mark: rgba(181, 173, 255, .10);
+  --jgc-featured-bg: linear-gradient(145deg, rgba(25, 49, 44, .9), rgba(35, 34, 62, .9));
+  --jgc-avatar-bg: linear-gradient(145deg, #192b2a, #24243f 60%, #30241f);
+  --jgc-avatar-ink: #edf1ff;
+  --jgc-avatar-muted: #a8b0c7;
+  --jgc-avatar-line: rgba(214, 220, 255, .12);
+  --jgc-avatar-line-strong: rgba(170, 181, 255, .27);
+  --jgc-avatar-accent: #8d98ef;
+  --jgc-avatar-node: rgba(27, 31, 52, .86);
+  --jgc-avatar-card: rgba(26, 31, 48, .78);
+  --jgc-avatar-shadow: rgba(0, 0, 0, .28);
+  --jgc-avatar-accent-shadow: rgba(104, 113, 224, .32);
 }
+
+html { scroll-behavior: smooth; }
+body { background: var(--jgc-page-bg); }
+.navbar { background: color-mix(in srgb, var(--jgc-page-bg) 86%, transparent); border-bottom: 1px solid var(--jgc-border); box-shadow: none; backdrop-filter: blur(18px); }
+.navbar__title { color: var(--jgc-text); font-size: 15px; letter-spacing: -.02em; }
+.navbar__link { color: var(--jgc-muted); font-size: 13px; font-weight: 650; }
+.navbar__link:hover, .navbar__link--active { color: var(--jgc-accent-strong); }
+.footer--dark { --ifm-footer-background-color: #111722; }
+
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
