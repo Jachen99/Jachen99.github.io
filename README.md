@@ -71,7 +71,7 @@ USE_SSH=true yarn deploy
 # 或使用 HTTPS
 GIT_USER=<你的 GitHub 用户名> yarn deploy
 ```
-> 默认部署到 `gh-pages-V4` 分支。
+> 源码分支不能直接作为 Pages 页面。构建产物统一部署到 `gh-pages-V4`，GitHub Pages 的发布来源也应保持为 `gh-pages-V4 / (root)`。
 
 ---
 

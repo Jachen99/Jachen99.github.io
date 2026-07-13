@@ -27,7 +27,7 @@ const config = {
     // 配置对错误链接的处理方式
     onBrokenLinks: 'throw', // 遇到错误链接抛出异常
     onBrokenMarkdownLinks: 'warn', // 遇到错误 Markdown 链接发出警告
-    deploymentBranch: 'gh-pages-V3', // 部署分支
+    deploymentBranch: 'gh-pages-V4', // GitHub Pages 静态产物分支
 
     // 配置网站的默认语言
     i18n: {

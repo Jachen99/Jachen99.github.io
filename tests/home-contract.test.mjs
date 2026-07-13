@@ -57,3 +57,10 @@ test('global theme defines light and dark personal-card tokens', async () => {
   assert.match(css, /\[data-theme='dark'\]/);
   assert.match(css, /--jgc-avatar-bg:/);
 });
+
+test('GitHub Pages deployment targets the active static branch and keeps the custom domain', async () => {
+  const config = await read('docusaurus.config.js');
+  const cname = await read('static/CNAME');
+  assert.match(config, /deploymentBranch: 'gh-pages-V4'/);
+  assert.equal(cname.trim(), 'blog.jiguanchen.space');
+});
