@@ -117,7 +117,7 @@ const config = {
         colorMode: {
                 defaultMode: 'light', // 默认清新浅色模式
             disableSwitch: false, // 允许用户切换配色模式
-            respectPrefersColorScheme: true, // 遵循用户系统的配色偏好
+                respectPrefersColorScheme: false, // 首次访问固定浅色，仍允许手动切换
         },
         // 社交分享图像
         image: 'img/docusaurus-social-card.jpg',

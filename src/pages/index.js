@@ -19,9 +19,7 @@ function SectionHeader({eyebrow, title, description}) {
 
 export default function Home() {
   return (
-    <Layout
-      title="季冠臣 · 个人数字名片"
-      description="季冠臣的个人数字名片：Java 后端、搜索、数据与 AI 工程能力，以及技术之外的生活。">
+    <Layout description="季冠臣的个人数字名片：Java 后端、搜索、数据与 AI 工程能力，以及技术之外的生活。">
       <main className={styles.page}>
         <ProfileHero identity={profile.identity} stats={profile.stats} traits={profile.traits} />
 

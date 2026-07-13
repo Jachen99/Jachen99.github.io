@@ -17,7 +17,7 @@
   --jgc-surface: rgba(255, 255, 255, .86);
   --jgc-surface-glass: rgba(255, 255, 255, .62);
   --jgc-text: #253142;
-  --jgc-muted: #6f7d89;
+  --jgc-muted: #65727e;
   --jgc-soft-text: #a3adb5;
   --jgc-border: rgba(59, 88, 89, .12);
   --jgc-border-strong: rgba(101, 118, 215, .28);
@@ -40,7 +40,7 @@
 
   --jgc-avatar-bg: linear-gradient(145deg, #edf9f5, #eeeefe 60%, #fff5ef);
   --jgc-avatar-ink: #35415c;
-  --jgc-avatar-muted: #778397;
+  --jgc-avatar-muted: #647086;
   --jgc-avatar-line: rgba(79, 93, 132, .14);
   --jgc-avatar-line-strong: rgba(87, 104, 161, .25);
   --jgc-avatar-accent: #727bdc;

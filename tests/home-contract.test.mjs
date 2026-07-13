@@ -14,10 +14,10 @@ test('home page composes all V1 sections', async () => {
   }
 });
 
-test('home page exposes the approved Chinese metadata', async () => {
+test('home page exposes the approved Chinese description without duplicating the site title', async () => {
   const source = await read('src/pages/index.js');
-  assert.match(source, /季冠臣 · 个人数字名片/);
   assert.match(source, /Java 后端、搜索、数据与 AI 工程/);
+  assert.doesNotMatch(source, /title="季冠臣 · 个人数字名片"/);
 });
 
 test('digital avatar exposes five accessible trait buttons', async () => {
@@ -45,6 +45,7 @@ test('site config exposes personal-card navigation and light default', async () 
   const config = await read('docusaurus.config.js');
   assert.match(config, /title: '季冠臣 · 个人数字名片'/);
   assert.match(config, /defaultMode: 'light'/);
+  assert.match(config, /respectPrefersColorScheme: false/);
   for (const label of ['关于我', '能力矩阵', '生活之外', '精选随笔']) {
     assert.match(config, new RegExp(label));
   }
