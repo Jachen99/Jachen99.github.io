@@ -1,6 +1,8 @@
-# Jachen99 的个人博客站点
+# 季冠臣 · 个人数字名片
 
-本项目基于 [Docusaurus 3](https://docusaurus.io/) 构建，是一个现代化、响应式、支持多主题的技术博客与随笔网站。支持全文检索、评论、浏览量统计、标签归档、RSS 订阅等功能，适合技术分享与个人成长记录。
+本项目基于 [Docusaurus 3](https://docusaurus.io/) 构建。首页以个人介绍、能力矩阵和生活兴趣为主，博客作为长期沉淀的内容库继续保留。
+
+> V1 内容原则：不公开公司、商业项目和私人手机号；默认使用清新浅色主题，同时支持深色模式。
 
 ---
 
@@ -69,7 +71,7 @@ USE_SSH=true yarn deploy
 # 或使用 HTTPS
 GIT_USER=<你的 GitHub 用户名> yarn deploy
 ```
-> 默认部署到 `gh-pages-V4` 分支。
+> 源码分支不能直接作为 Pages 页面。构建产物统一部署到 `gh-pages-V4`，GitHub Pages 的发布来源也应保持为 `gh-pages-V4 / (root)`。
 
 ---
 

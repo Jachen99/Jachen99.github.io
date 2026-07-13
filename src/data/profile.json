@@ -1,0 +1,42 @@
+{
+  "identity": {
+    "name": "季冠臣",
+    "role": "高级 Java 后端工程师 · AI 工程方向",
+    "eyebrow": "Java Backend · Search · Data · AI Engineering",
+    "headline": "构建复杂系统，保持简单内核。",
+    "summary": "你好，我是季冠臣。一个喜欢把复杂问题拆开的工程师，专注于 Java 后端、搜索平台、AI 数据工程与工程化建设，也持续探索技术之外更大的世界。",
+    "email": "chenja630@gmail.com",
+    "github": "https://github.com/Jachen99"
+  },
+  "stats": [
+    {"value": "5+", "label": "年持续构建"},
+    {"value": "Java", "label": "核心语言"},
+    {"value": "AI", "label": "探索方向"}
+  ],
+  "traits": [
+    {"id": "mind", "index": "01", "title": "大脑", "subtitle": "复杂问题拆解 · 系统边界 · 持续学习", "symbol": "◈"},
+    {"id": "vision", "index": "02", "title": "眼睛", "subtitle": "关注细节 · 定位异常 · 洞察链路", "symbol": "⌾"},
+    {"id": "core", "index": "03", "title": "心脏", "subtitle": "责任感 · 长期主义 · 稳定可靠", "symbol": "◇"},
+    {"id": "build", "index": "04", "title": "双手", "subtitle": "动手能力 · 工程落地 · 快速验证", "symbol": "⌘"},
+    {"id": "move", "index": "05", "title": "双脚", "subtitle": "执行力 · 保持运动 · 持续前进", "symbol": "↟"}
+  ],
+  "capabilities": [
+    {"id": "java", "title": "Java 与 Spring 生态", "description": "并发、JVM、服务端设计，以及可复用的 SDK、Starter 与工程规范。", "tags": ["Java 8-21", "Spring Boot", "JUC", "JVM"], "size": "large"},
+    {"id": "search", "title": "搜索与检索", "description": "从索引、查询到相关性和性能，构建可靠的搜索体验。", "tags": ["Elasticsearch", "OpenSearch", "Query DSL"], "size": "medium"},
+    {"id": "stability", "title": "稳定性治理", "description": "慢查询、缓存、消息与数据链路的系统化排查。", "tags": ["Redis", "Kafka"], "size": "small"},
+    {"id": "ai", "title": "AI Engineering", "description": "让模型连接数据、知识与工具，而不是停留在演示层。", "tags": ["RAG", "MCP", "Tools", "AI Search"], "size": "medium"},
+    {"id": "data", "title": "数据工程", "description": "处理数据同步、清洗、标准化和查询优化，为搜索与 AI 提供可靠底座。", "tags": ["ClickHouse", "Iceberg", "LanceDB", "MySQL"], "size": "large"},
+    {"id": "engineering", "title": "工程化", "description": "用工具和规范减少重复，让团队稳定交付。", "tags": ["Docker", "CI/CD"], "size": "small"}
+  ],
+  "interests": [
+    {"icon": "🏂", "title": "运动", "description": "滑雪 · 跑步 · 羽毛球 · 健身"},
+    {"icon": "📚", "title": "阅读", "description": "社科 · 技术 · 经济 · 人与世界"},
+    {"icon": "🧭", "title": "探索", "description": "城市 · 人文 · 新鲜体验"},
+    {"icon": "🛠️", "title": "折腾", "description": "把想法做出来，再不断变好"}
+  ],
+  "notes": [
+    {"type": "搜索 · Elasticsearch", "title": "Elasticsearch 的高阶语法与分片策略", "description": "从查询到分片，理解搜索性能背后的结构与取舍。", "href": "/blog/es-advanced-syntax-and-sharding-strategy", "featured": true},
+    {"type": "系统 · 性能", "title": "探究零拷贝技术", "description": "从系统调用和数据流动出发，理解性能优化的底层逻辑。", "href": "/blog/os-zero-copy", "featured": false},
+    {"type": "构建 · 分享", "title": "不花钱，给技术博客做点简单的 SEO", "description": "让认真写下的内容，更容易被真正需要它的人看见。", "href": "/blog/simple-seo-for-tech-blog", "featured": false}
+  ]
+}

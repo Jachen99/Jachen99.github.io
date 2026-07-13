@@ -1,23 +1,65 @@
-/**
- * CSS files with the .module.css suffix will be treated as CSS modules
- * and scoped locally.
- */
-
-.heroBanner {
-  padding: 4rem 0;
-  text-align: center;
-  position: relative;
+.page {
   overflow: hidden;
+  background: var(--jgc-page-bg);
+  color: var(--jgc-text);
 }
 
-@media screen and (max-width: 996px) {
-  .heroBanner {
-    padding: 2rem;
-  }
+.container {
+  width: min(1160px, calc(100% - 40px));
+  margin: 0 auto;
 }
 
-.buttons {
-  display: flex;
+.section {
+  padding: 104px 0;
+  scroll-margin-top: 72px;
+}
+
+.softSection {
+  position: relative;
+  background: var(--jgc-soft-bg);
+  border-block: 1px solid var(--jgc-border);
+}
+
+.sectionHeader {
+  max-width: 700px;
+  margin-bottom: 38px;
+}
+
+.sectionEyebrow {
+  display: inline-flex;
   align-items: center;
-  justify-content: center;
+  gap: 10px;
+  color: var(--jgc-accent-strong);
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .17em;
+}
+
+.sectionEyebrow::before {
+  width: 24px;
+  height: 2px;
+  content: '';
+  background: var(--jgc-accent);
+}
+
+.sectionHeader h2 {
+  margin: 14px 0 12px;
+  color: var(--jgc-text);
+  font-size: clamp(32px, 4vw, 52px);
+  line-height: 1.12;
+  letter-spacing: -.045em;
+}
+
+.sectionHeader p {
+  margin: 0;
+  color: var(--jgc-muted);
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+@media (max-width: 760px) {
+  .container { width: min(100% - 28px, 1160px); }
+  .section { padding: 76px 0; }
+  .sectionHeader { margin-bottom: 28px; }
 }
