@@ -50,7 +50,7 @@ const config = {
                         type: ['rss', 'atom'], // 提供 RSS 和 Atom 订阅源
                         xslt: true, // 使用 XSLT 样式
                     },
-                    editUrl: 'https://github.com/Jachen99/Jachen99.github.io/tree/V3.0.0/', // GitHub 上博客编辑链接
+                    editUrl: 'https://github.com/Jachen99/Jachen99.github.io/edit/codex/personal-card-v1/', // GitHub 上博客编辑链接
 
                     // 修改博客配置
                     blogTitle: '我的个人博客', // 博客标题
