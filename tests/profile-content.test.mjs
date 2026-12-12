@@ -27,3 +27,15 @@ test('selected notes keep stable blog URLs', () => {
     assert.match(note.href, /^\/blog\/[a-zA-Z0-9-]+$/);
   }
 });
+
+test('home spotlight points to an existing article and its local preview', async () => {
+  const {href, poster} = profile.spotlight;
+  const article = await readFile(
+    new URL('../blog/2026/12-12-bookmark-semantic-search.md', import.meta.url),
+    'utf8',
+  );
+  const slug = article.match(/^slug: (\S+)/m)[1];
+  assert.equal(href, `/blog/${slug}`);
+  assert.ok(article.includes(`poster="${poster}"`));
+  assert.ok((await readFile(new URL(`../static${poster}`, import.meta.url))).length);
+});

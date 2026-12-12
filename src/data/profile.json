@@ -4,7 +4,7 @@
     "role": "高级 Java 后端工程师 · AI 工程方向",
     "eyebrow": "Java Backend · Search · Data · AI Engineering",
     "headline": "构建复杂系统，保持简单内核。",
-    "summary": "你好，我是季冠臣。一个喜欢把复杂问题拆开的工程师，专注于 Java 后端、搜索平台、AI 数据工程与工程化建设，也持续探索技术之外更大的世界。",
+    "summary": "我用 Java 开发后端服务，优化搜索平台的检索体验，也为 AI 应用搭建数据链路。",
     "email": "chenja630@gmail.com",
     "github": "https://github.com/Jachen99"
   },
@@ -34,6 +34,12 @@
     {"icon": "🧭", "title": "探索", "description": "城市 · 人文 · 新鲜体验"},
     {"icon": "🛠️", "title": "折腾", "description": "把想法做出来，再不断变好"}
   ],
+  "spotlight": {
+    "title": "在浏览器里做 Chrome 书签语义检索",
+    "description": "只记得网站的用途，还能找到它吗？我用 609 个书签和 12 组查询，测试了向量检索、关键词和用途标签如何影响排序。",
+    "href": "/blog/bookmark-semantic-search",
+    "poster": "/media/bookmark-search-demo.png"
+  },
   "notes": [
     {"type": "搜索 · Elasticsearch", "title": "Elasticsearch 的高阶语法与分片策略", "description": "从查询到分片，理解搜索性能背后的结构与取舍。", "href": "/blog/es-advanced-syntax-and-sharding-strategy", "featured": true},
     {"type": "系统 · 性能", "title": "探究零拷贝技术", "description": "从系统调用和数据流动出发，理解性能优化的底层逻辑。", "href": "/blog/os-zero-copy", "featured": false},

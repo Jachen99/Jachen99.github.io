@@ -1,41 +1,30 @@
 import React, {useState} from 'react';
+import avatar from './avatar.webp';
+import Icon from './Icon';
 import styles from './home.module.css';
 
-export default function DigitalAvatar({traits, role}) {
+export default function DigitalAvatar({traits}) {
   const [activeTrait, setActiveTrait] = useState(traits[0].id);
-  const selected = traits.find((trait) => trait.id === activeTrait) || traits[0];
+  const index = Math.max(0, traits.findIndex((trait) => trait.id === activeTrait));
+  const selected = traits[index];
 
   return (
-    <div className={styles.avatarPanel} aria-label="可交互的个人能力角色图">
-      <div className={styles.avatarTopline}>
-        <span>DIGITAL SELF / V1.0</span>
-        <span className={styles.liveDot}>ONLINE</span>
-      </div>
+    <div className={styles.avatarPanel} role="group" aria-label="点击图标了解我的五个特点">
       <div className={styles.avatarStage}>
-        <div className={styles.orbitOne} aria-hidden="true" />
-        <div className={styles.orbitTwo} aria-hidden="true" />
-        <div className={styles.sparkles} aria-hidden="true"><i>✦</i><i>+</i><i>✧</i><i>·</i></div>
-        <div className={styles.boy} aria-hidden="true">
-          <div className={styles.boyShadow} />
-          <div className={styles.legLeft}><b /></div>
-          <div className={styles.legRight}><b /></div>
-          <div className={styles.body}>
-            <div className={styles.hood} />
-            <span className={styles.chestMark}>J</span>
-            <div className={styles.armLeft}><b /></div>
-            <div className={styles.armRight}><b /></div>
-          </div>
-          <div className={styles.neck} />
-          <div className={styles.head}>
-            <span className={styles.earLeft} /><span className={styles.earRight} />
-            <div className={styles.hair}><i /><i /><i /><i /></div>
-            <span className={styles.browLeft} /><span className={styles.browRight} />
-            <span className={styles.eyeLeft} /><span className={styles.eyeRight} />
-            <span className={styles.blushLeft} /><span className={styles.blushRight} />
-            <span className={styles.mouth} />
-          </div>
-        </div>
-
+        <svg className={styles.orbits} style={{'--orbit-angle': `${index * 6}deg`}}
+          viewBox="0 0 600 500" aria-hidden="true">
+          <ellipse cx="300" cy="248" rx="230" ry="222" strokeDasharray="4 7" />
+          <ellipse cx="300" cy="248" rx="207" ry="200" />
+          <ellipse cx="300" cy="248" rx="296" ry="131" transform="rotate(-23 300 248)" />
+          <g fill="currentColor" stroke="none">
+            <circle cx="70" cy="248" r="4" />
+            <circle cx="373" cy="37" r="4" />
+            <circle cx="158" cy="423" r="5" />
+            <circle cx="556" cy="107" r="3" />
+            <path d="M52 146q14 0 14-14 0 14 14 14-14 0-14 14 0-14-14-14M523 395q10 0 10-10 0 10 10 10-10 0-10 10 0-10-10-10"/>
+          </g>
+        </svg>
+        <img className={styles.avatar} src={avatar} width="896" height="896" alt="" />
         {traits.map((trait) => (
           <button
             key={trait.id}
@@ -44,19 +33,15 @@ export default function DigitalAvatar({traits, role}) {
             aria-pressed={activeTrait === trait.id}
             aria-label={`${trait.title}：${trait.subtitle}`}
             onClick={() => setActiveTrait(trait.id)}>
-            <span>{trait.symbol}</span>
+            <Icon name={trait.id} />
           </button>
         ))}
-
-        <div className={styles.traitCard} aria-live="polite">
-          <small>ABILITY NODE / {selected.index}</small>
+      </div>
+      <div className={styles.traitCard} aria-live="polite" aria-atomic="true">
+        <div key={selected.id}>
           <strong>{selected.title}</strong>
           <span>{selected.subtitle}</span>
         </div>
-      </div>
-      <div className={styles.avatarFooter}>
-        <span>{role}</span>
-        <span>点击节点认识我</span>
       </div>
     </div>
   );
