@@ -24,3 +24,6 @@ build/*
 
 # But not the CNAME file
 !build/CNAME
+
+# Local visitor DB and SQLite journals
+/.local/visitors/

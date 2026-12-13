@@ -13,6 +13,11 @@
     "swizzle": "docusaurus swizzle",
     "clear": "docusaurus clear",
     "serve": "docusaurus serve",
+    "docs:build": "docusaurus build --config docusaurus.docs.config.js --out-dir node_modules/.cache/local-docs && node scripts/prepare-preview.mjs",
+    "docs:preview": "npm run docs:build && docusaurus serve --dir node_modules/.cache/local-docs --host 127.0.0.1 --no-open",
+    "visitors": "python3 -B scripts/visitors.py",
+    "test:visitors": "python3 -B -m unittest discover -s tests -p test_visitors.py",
+    "preview:refresh": "docusaurus build --out-dir node_modules/.cache/blog-preview-next && node scripts/refresh-preview.mjs",
     "write-translations": "docusaurus write-translations",
     "write-heading-ids": "docusaurus write-heading-ids"
   },
@@ -31,7 +36,11 @@
   },
   "devDependencies": {
     "@docusaurus/module-type-aliases": "3.6.0",
-    "@docusaurus/types": "3.6.0"
+    "@docusaurus/types": "3.6.0",
+    "remark-gfm": "^4.0.0",
+    "remark-mdx": "^3.0.0",
+    "remark-parse": "^11.0.0",
+    "unified": "^11.0.0"
   },
   "browserslist": {
     "production": [

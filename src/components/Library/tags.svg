@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -4 400 182" fill="none">
+  <defs>
+    <linearGradient id="blue" x2=".85" y2="1">
+      <stop stop-color="#91adff"/><stop offset=".63" stop-color="#6779e0"/><stop offset="1" stop-color="#5258cb"/>
+    </linearGradient>
+    <linearGradient id="mint" x2=".8" y2=".85">
+      <stop stop-color="#b5f6e7"/><stop offset="1" stop-color="#55c6ae"/>
+    </linearGradient>
+    <path id="tag" d="M9 2h58q5 0 9 4l22 23q5 6 0 12L76 64q-4 4-9 4H9q-8 0-8-8V10q0-8 8-8Z"/>
+    <path id="star" d="M0-11Q1-1 10 0 1 1 0 11-1 1-10 0-1-1 0-11Z"/>
+  </defs>
+  <ellipse cx="193" cy="92" rx="161" ry="50" transform="rotate(-12 193 92)"
+    stroke="#788ace" stroke-opacity=".46" stroke-dasharray="4 6" stroke-width="1.3"/>
+  <circle cx="325" cy="96" r="4" fill="#92a4ee"/>
+  <circle cx="73" cy="91" r="3" fill="#74d7be"/>
+  <use href="#star" transform="translate(88 51)" fill="#7d90ed"/>
+  <use href="#star" transform="translate(299 39) scale(.67)" fill="#8a90eb"/>
+  <use href="#star" transform="translate(261 148) scale(.85)" fill="#54c2aa"/>
+  <g transform="translate(310 74) rotate(20) scale(-1 1)">
+    <use href="#tag" y="5" fill="#35a48f"/>
+    <use href="#tag" fill="url(#mint)" stroke="#d3fff7"/>
+    <circle cx="80" cy="35" r="6" fill="#318c81" stroke="#d2fff4" stroke-width="3"/>
+    <path d="M29 26l-9 9 9 9m19-18 9 9-9 9m-15-21 7 24" stroke="white" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <path d="M135 102C95 27 241-19 244 45" stroke="#7073ab" stroke-width="3" stroke-linecap="round"/>
+  <g transform="translate(90 90) rotate(-25) scale(1.24)">
+    <use href="#tag" y="5" fill="#4549af"/>
+    <use href="#tag" fill="url(#blue)" stroke="#c6d4ff"/>
+    <circle cx="80" cy="35" r="6" fill="#404497" stroke="#cbd5ff" stroke-width="3"/>
+    <path d="M22 29h31M20 41h31M33 19l-6 32m19-32-6 32" stroke="white" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+  <path d="M244 45Q246 66 223 80Q212 86 198 87" stroke="#7073ab" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,138 @@
+.banner.banner::before { background-image: url('./docs.svg'); }
+.banner button, .empty button { cursor: pointer; border: 0; background: transparent; }
+.banner button { color: var(--muted); }
+.banner button:hover { color: var(--link); }
+.note {
+  margin: 22px 0 0;
+  padding-inline: 3px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.note a, .group h2 a:hover { color: var(--link); }
+.groups { columns: 2; column-gap: 18px; margin-top: 22px; }
+.groups:has(> :only-child) { columns: 1; }
+.groups mark { color: var(--link); background: var(--pale); font-weight: 700; }
+@media (min-width: 801px) {
+  .group:only-child .list { columns: 2; column-gap: 36px; }
+  .group:only-child li { break-inside: avoid; }
+}
+.group, .cards a {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+.group {
+  --tint: #148877;
+  break-inside: avoid;
+  padding: 21px 24px 14px;
+  margin: 0 0 18px;
+}
+.group[data-icon='build'] { --tint: #546bd1; }
+.group[data-icon='core'] { --tint: #be537d; }
+.group[data-icon='engineering'] { --tint: #925ace; }
+.group h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  margin: 0 0 9px;
+  color: var(--ink);
+}
+.group h2 a { color: inherit; padding: 8px 0; overflow-wrap: anywhere; }
+.group h2 a span { color: var(--muted); font-size: 14px; }
+.icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  color: var(--tint);
+  background: color-mix(in srgb, var(--tint) 11%, var(--paper));
+}
+[data-theme='dark'] .icon {
+  color: color-mix(in srgb, var(--tint) 55%, white);
+  background: color-mix(in srgb, var(--tint) 24%, var(--paper));
+}
+.count {
+  margin-left: auto;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.list, .list > li { margin: 0; padding: 0; list-style: none; min-width: 0; }
+.list a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  height: 100%;
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.6;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+  padding: 10px 6px;
+  border-radius: 9px;
+}
+.list svg { flex: none; color: var(--muted); }
+.arrow { margin-left: auto; font-size: 17px; color: var(--muted); line-height: 1; }
+.list a:is(:hover, :focus-visible) {
+  text-decoration: none;
+  color: var(--link);
+  background: var(--pale);
+}
+.list a:is(:hover, :focus-visible) :is(.arrow, svg) { color: inherit; }
+.cards ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 20px;
+}
+.cards .list a { padding: 22px; font-size: 17px; font-weight: 600; border-radius: 15px; gap: 15px; }
+.cards .list svg {
+  width: 40px;
+  height: 42px;
+  padding: 10px;
+  color: var(--link);
+  background: var(--pale);
+  border-radius: 11px;
+}
+.cards a:is(:hover, :focus-visible) { border-color: var(--jgc-border-strong); }
+@media (prefers-reduced-motion: no-preference) {
+  .list a { transition: color .16s, background .16s, border-color .16s; }
+  .arrow { transition: transform .16s; }
+  .list a:is(:hover, :focus-visible) .arrow { transform: translateX(3px); }
+}
+.cover.cover h1 { margin-bottom: 0; }
+.paper { padding-bottom: 26px; }
+.paper :global(.theme-doc-footer) { padding-top: 14px; border-top: 1px solid var(--line); font-size: 14px; }
+.sidebar :global(.menu) { font-size: 14px; padding: 0; }
+.sidebar :global(.menu__list-item-collapsible) a { flex: 1; }
+.sidebar nav a[aria-current='page'] { color: var(--link); }
+@media (max-width: 996px) {
+  :global(html[data-has-hydrated='false']) .sidebar {
+    display: block;
+    position: static;
+    order: -1;
+    max-height: 36vh;
+  }
+}
+@media (max-width: 800px) {
+  .groups { columns: 1; margin-top: 16px; }
+  .group { padding: 15px 18px 10px; margin-bottom: 12px; }
+  .group h2 { font-size: 17px; }
+  .list a { padding-inline: 3px; }
+  .cards ul { grid-template-columns: 1fr; gap: 10px; margin-top: 16px; }
+  .cards .list a { min-height: 64px; padding: 12px 16px; gap: 12px; font-size: 15px; }
+  .cards .list svg { width: 32px; height: 34px; padding: 7px; }
+  .note { margin-top: 16px; font-size: 13px; }
+}
+@media (max-width: 620px) {
+  .banner h1 { max-width: 62%; font-size: clamp(21px, 6.4vw, 28px); }
+  .banner.banner::before { width: 44%; right: 0; height: 90px; }
+  .paper { padding-bottom: 18px; }
+}

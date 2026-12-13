@@ -20,12 +20,15 @@ export default function ProfileHero({identity, stats, traits}) {
       <div className={styles.heroInner}>
         <div className={styles.heroCopy}>
           <div className={styles.available}>AVAILABLE FOR THE NEXT CHALLENGE</div>
-          <h1><span>你好，我是</span>{identity.name}</h1>
+          <h1 tabIndex={-1}><span>你好，我是</span>{identity.name}</h1>
           <p className={styles.role}>{identity.role}</p>
           <p className={styles.summary}>{identity.headline}<br />{identity.summary}</p>
           <div className={styles.heroActions}>
             <a className={styles.primaryAction} href="#skills">查看能力图谱 <Icon name="down" size={18} /></a>
-            <a className={styles.secondaryAction} href={`mailto:${identity.email}`}><Icon name="mail" size={18} />和我聊聊</a>
+            <address className={styles.email}>
+              <Icon name="mail" size={18} />
+              <span>{identity.email}</span>
+            </address>
           </div>
         </div>
         <DigitalAvatar traits={traits} />

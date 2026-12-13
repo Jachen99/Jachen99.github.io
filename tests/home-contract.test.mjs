@@ -28,10 +28,11 @@ test('digital avatar exposes five accessible trait buttons', async () => {
   assert.match(source, /setActiveTrait/);
 });
 
-test('profile hero keeps contact and skills actions', async () => {
+test('profile hero displays the public email independently of the skills link', async () => {
   const source = await read('src/components/Home/ProfileHero.js');
   assert.match(source, /href="#skills"/);
-  assert.match(source, /mailto:/);
+  assert.match(source, /identity\.email/);
+  assert.doesNotMatch(source, /mailto:/i);
   assert.match(source, /<DigitalAvatar/);
 });
 
@@ -46,9 +47,18 @@ test('site config exposes personal-card navigation and light default', async () 
   assert.match(config, /title: '季冠臣 · 个人数字名片'/);
   assert.match(config, /defaultMode: 'light'/);
   assert.match(config, /respectPrefersColorScheme: false/);
-  for (const label of ['关于我', '能力矩阵', '生活之外', '精选随笔']) {
+  for (const label of ['关于我', '能力矩阵', '精选随笔']) {
     assert.match(config, new RegExp(label));
   }
+});
+
+test('the navigation, footer and search shortcut keep the human anchor under 代码之外', async () => {
+  const config = await read('docusaurus.config.js');
+  const entries = config.match(/\{[^{}]*['"]\/#human['"][^{}]*\}/g) || [];
+  assert.deepEqual(entries.map(entry => entry.match(/label:\s*['"]([^'"]+)['"]/)?.[1]),
+    ['代码之外', '代码之外']);
+  const search = await read('src/theme/SearchBar.js');
+  assert.match(search, /\[['"]代码之外['"],\s*['"]\/#human['"]\]/);
 });
 
 test('global theme defines light and dark personal-card tokens', async () => {

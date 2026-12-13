@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 182" fill="none">
+  <defs>
+    <linearGradient id="folder" x2=".8" y2="1">
+      <stop stop-color="#93afff"/><stop offset=".65" stop-color="#687de4"/><stop offset="1" stop-color="#525bc9"/>
+    </linearGradient>
+    <linearGradient id="mint" x2=".75" y2="1">
+      <stop stop-color="#98eed7"/><stop offset="1" stop-color="#43bfa6"/>
+    </linearGradient>
+    <path id="star" d="M0-11Q1-1 10 0 1 1 0 11-1 1-10 0-1-1 0-11Z"/>
+    <path id="front" d="M-72-8q-2-10 9-10H65q10 0 8 10L61 46q-2 8-11 8H-63q-9 0-9-10Z"/>
+  </defs>
+  <ellipse cx="198" cy="94" rx="162" ry="49" transform="rotate(-12 198 94)"
+    stroke="#788ace" stroke-opacity=".5" stroke-dasharray="4 6" stroke-width="1.3"/>
+  <circle cx="77" cy="92" r="3.5" fill="#70d5bf"/>
+  <circle cx="322" cy="103" r="4" fill="#92a4ee"/>
+  <use href="#star" transform="translate(98 47)" fill="#7d90ed"/>
+  <use href="#star" transform="translate(276 35) scale(.8)" fill="#50c7ad"/>
+  <use href="#star" transform="translate(122 155) scale(.66)" fill="#9086eb"/>
+  <g transform="translate(190 94) rotate(-8)">
+    <path d="M-72 46-82-42q-1-11 10-11h39q6 0 10 5l9 11h66q10 0 10 10l-4 71Z" fill="#5258bf"/>
+    <rect x="-63" y="-39" width="110" height="76" rx="8" transform="rotate(-7)" fill="#b6ccfc" stroke="#d6e6ff"/>
+    <rect x="-55" y="-53" width="109" height="86" rx="8" transform="rotate(10)" fill="#fff" stroke="#dfe9ff"/>
+    <path d="M-31-43h45m-45 10H28" transform="rotate(10)" stroke="#b2c9f8" stroke-width="5" stroke-linecap="round"/>
+    <use href="#front" y="5" fill="#424cae"/>
+    <use href="#front" fill="url(#folder)" stroke="#cddfff" stroke-width="1.4"/>
+    <rect x="-29" y="3" width="48" height="17" rx="6" fill="#f4f7ff"/>
+    <path d="M-19 11.5H9" stroke="#7487dd" stroke-linecap="round" stroke-width="4"/>
+  </g>
+  <g transform="translate(256 117)">
+    <circle cy="4" r="38" fill="#299d8c"/>
+    <circle r="38" fill="url(#mint)" stroke="#cdfff5" stroke-width="1.5"/>
+    <circle r="29.5" fill="#f6fffc"/>
+    <path d="M0-24v2M24 0h-2M0 24v-2M-24 0h2" stroke="#81d4c6" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-12-9 0 0l13-14" stroke="#4359a4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle r="3.8" fill="#4eb9a6"/>
+  </g>
+</svg>

@@ -21,12 +21,24 @@
     {"id": "move", "index": "05", "title": "双脚", "subtitle": "执行力 · 保持运动 · 持续前进", "symbol": "↟"}
   ],
   "capabilities": [
-    {"id": "java", "title": "Java 与 Spring 生态", "description": "并发、JVM、服务端设计，以及可复用的 SDK、Starter 与工程规范。", "tags": ["Java 8-21", "Spring Boot", "JUC", "JVM"], "size": "large"},
-    {"id": "search", "title": "搜索与检索", "description": "从索引、查询到相关性和性能，构建可靠的搜索体验。", "tags": ["Elasticsearch", "OpenSearch", "Query DSL"], "size": "medium"},
-    {"id": "stability", "title": "稳定性治理", "description": "慢查询、缓存、消息与数据链路的系统化排查。", "tags": ["Redis", "Kafka"], "size": "small"},
-    {"id": "ai", "title": "AI Engineering", "description": "让模型连接数据、知识与工具，而不是停留在演示层。", "tags": ["RAG", "MCP", "Tools", "AI Search"], "size": "medium"},
-    {"id": "data", "title": "数据工程", "description": "处理数据同步、清洗、标准化和查询优化，为搜索与 AI 提供可靠底座。", "tags": ["ClickHouse", "Iceberg", "LanceDB", "MySQL"], "size": "large"},
-    {"id": "engineering", "title": "工程化", "description": "用工具和规范减少重复，让团队稳定交付。", "tags": ["Docker", "CI/CD"], "size": "small"}
+    {
+      "id": "java", "title": "Java 与 Spring 生态", "description": "并发、JVM、服务端设计，以及可复用的 SDK、Starter 与工程规范。", "tags": ["Java 8-21", "Spring Boot", "JUC", "JVM"], "size": "large"
+    },
+    {
+      "id": "search", "title": "搜索与检索", "description": "从索引、查询到相关性和性能，构建可靠的搜索体验。", "tags": ["Elasticsearch", "OpenSearch", "Query DSL"], "size": "medium"
+    },
+    {
+      "id": "stability", "title": "稳定性治理", "description": "慢查询、缓存、消息与数据链路的系统化排查。", "tags": ["Redis", "Kafka"], "size": "small"
+    },
+    {
+      "id": "ai", "title": "AI Engineering", "description": "让模型连接数据、知识与工具，而不是停留在演示层。", "tags": ["RAG", "MCP", "Tools", "AI Search"], "size": "medium"
+    },
+    {
+      "id": "data", "title": "数据工程", "description": "处理数据同步、清洗、标准化和查询优化，为搜索与 AI 提供可靠底座。", "tags": ["ClickHouse", "Iceberg", "LanceDB", "MySQL"], "size": "large"
+    },
+    {
+      "id": "engineering", "title": "工程化", "description": "用工具和规范减少重复，让团队稳定交付。", "tags": ["Docker", "CI/CD"], "size": "small"
+    }
   ],
   "interests": [
     {"icon": "🏂", "title": "运动", "description": "滑雪 · 跑步 · 羽毛球 · 健身"},

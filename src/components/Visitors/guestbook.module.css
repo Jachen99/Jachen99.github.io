@@ -1,0 +1,116 @@
+.banner.banner::before { background-image: url('./guestbook.svg'); }
+.banner p { color: var(--site-copy, #51617c); width: 56%; margin: 12px 0 0; line-height: 1.8; }
+[data-theme='dark'] .banner { --site-copy: #c3cde4; }
+.layout {
+  display: grid;
+  grid-template-columns: minmax(320px, 38%) minmax(0, 1fr);
+  gap: 22px;
+  align-items: start;
+  margin-top: 22px;
+}
+.panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 24px;
+  overflow-wrap: anywhere;
+}
+.panel h2 { margin: 0; color: var(--ink); font-size: 19px; line-height: 1.45; }
+.panel button {
+  min-height: 44px;
+  padding: 0 10px;
+  font: 600 14px/1.4 var(--ifm-font-family-base);
+  color: var(--link);
+  background: transparent;
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.panel button:disabled { opacity: .55; cursor: default; }
+.panel button:enabled:hover { background: var(--pale); }
+.composer { position: sticky; top: calc(var(--ifm-navbar-height) + 16px); }
+.composer p { font-size: 14px; color: var(--muted); line-height: 1.7; margin: 10px 0 0; }
+.composer label, .label { display: block; font-weight: 600; font-size: 14px; }
+.composer > label, .label { margin: 17px 0 6px; }
+.label, .heading, .pager, .message header { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.label span, .message time, .pager span { color: var(--muted); font-size: 13px; font-weight: 400; font-variant-numeric: tabular-nums; }
+.composer input, .composer textarea {
+  display: block;
+  width: 100%;
+  min-height: 46px;
+  border: 1px solid var(--jgc-border-strong);
+  border-radius: 11px;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 10px 13px;
+  font: 400 16px/1.6 var(--ifm-font-family-base);
+  resize: vertical;
+}
+.composer :is(input, textarea)::placeholder { color: var(--muted); }
+.composer :is(input, textarea):focus {
+  outline: 0;
+  border-color: var(--link);
+  box-shadow: 0 0 0 3px var(--pale);
+}
+.composer .submit {
+  width: 100%;
+  min-height: 46px;
+  margin-top: 18px;
+  background: var(--link);
+  color: var(--paper);
+  font-size: 15px;
+}
+.composer .submit:enabled:hover { background: color-mix(in srgb, var(--link) 85%, var(--ink)); }
+.composer .error { color: #b6293f; }
+[data-theme='dark'] .composer .error { color: #ffa9b6; }
+.composer .success { color: var(--link); }
+.list { scroll-margin-top: calc(var(--ifm-navbar-height) + 14px); }
+.list:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+.heading { margin: -8px -10px 8px 0; }
+.heading h2 span { margin-left: 10px; font-size: 14px; color: var(--muted); font-weight: 400; }
+.message { padding: 20px 0; border-top: 1px solid var(--line); }
+.message:last-child { padding-bottom: 0; }
+.message header { justify-content: flex-start; font-size: 15px; }
+.message header > span {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  color: var(--link);
+  background: var(--pale);
+  font-weight: 600;
+}
+.message time { margin-left: auto; white-space: nowrap; }
+.message p { white-space: pre-wrap; margin: 10px 0 0; line-height: 1.85; font-size: 15px; }
+.reply {
+  background: color-mix(in srgb, var(--pale) 75%, var(--paper));
+  border-radius: 12px;
+  margin-top: 13px;
+  padding: 12px 16px;
+}
+.reply strong { color: var(--link); font-size: 13px; }
+.reply p { margin-top: 3px; }
+.pager { padding-top: 14px; border-top: 1px solid var(--line); flex-wrap: wrap; }
+.notice { padding: 48px 0; margin: 0; color: var(--muted); text-align: center; font-size: 14px; }
+.notice p { margin: 6px 0 0; }
+.notice svg { color: var(--link); }
+.notice strong { display: block; margin-top: 10px; color: var(--ink); font-size: 17px; }
+@media (max-height: 740px) {
+  .composer { position: static; }
+}
+@media (max-width: 800px) {
+  .layout { grid-template-columns: minmax(0, 1fr); gap: 14px; margin-top: 16px; }
+  .composer { position: static; }
+  .composer textarea { height: 118px; }
+  .panel { padding: 18px; }
+  .panel h2 { font-size: 17px; }
+}
+@media (max-width: 620px) {
+  .banner.banner { min-height: 148px; justify-content: space-between; }
+  .banner.banner::before { height: 78px; width: 50%; right: 0; top: 1px; }
+  .banner p { width: 100%; font-size: 14px; margin-top: 22px; }
+  .message time, .pager span { font-size: 12px; }
+  .notice { padding-block: 26px; }
+}

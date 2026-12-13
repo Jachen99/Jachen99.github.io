@@ -1,0 +1,52 @@
+.stats { margin-top: 14px; font-size: 13px; }
+.totals, .extra, .actions, .actions button, .shortcuts {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+/* Reserve the same height during loading, success and retry. Browser history
+   can restore the bottom of a filtered archive before the response arrives. */
+.totals, .totals button { min-height: 36px; }
+.totals b { color: var(--site-ink); margin-left: 4px; font-size: 16px; font-variant-numeric: tabular-nums; }
+.extra { align-items: baseline; margin-top: 4px; }
+.extra a, .extra summary, .stats button { font: inherit; color: var(--site-link); font-weight: 550; cursor: pointer; padding: 7px 0; }
+.extra details { flex: 1; }
+.extra details[open] { flex-basis: 100%; }
+.extra details div { max-width: 38em; }
+.stats button { display: block; background: transparent; border: none; text-decoration: underline; }
+.views { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+.actions { gap: 8px; margin-top: 18px; font-size: 14px; }
+.actions button {
+  gap: 6px;
+  padding: 0 13px;
+  min-height: 40px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  cursor: pointer;
+  background: color-mix(in srgb, var(--paper) 85%, transparent);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 550;
+}
+.actions button span { font-variant-numeric: tabular-nums; }
+.actions button:disabled { cursor: wait; opacity: .65; }
+.actions button:hover, .actions button[aria-pressed='true'] {
+  color: var(--link);
+  border-color: color-mix(in srgb, currentColor 35%, transparent);
+  background: var(--paper);
+}
+.actions .like[aria-pressed='true'] { color: #bd2954; }
+[data-theme='dark'] .actions .like[aria-pressed='true'] { color: #ff94b4; }
+.actions button[aria-pressed='true'] svg { fill: currentColor; }
+.actions small { flex-basis: 100%; order: 2; color: var(--ink); font-size: 13px; }
+.actions button + .shortcuts { margin-left: 8px; }
+.shortcuts a { padding: 9px 0; color: var(--link); font-weight: 550; }
+@media (max-width: 800px) {
+  .actions { margin-top: 12px; gap: 2px 8px; }
+  .actions button { min-height: 44px; }
+  .shortcuts { margin-left: 2px; }
+  .extra a, .extra summary, .stats button { padding-block: 11px; }
+  .totals, .totals button { min-height: 44px; }
+}
+.stats .totals button { padding-block: 0; }

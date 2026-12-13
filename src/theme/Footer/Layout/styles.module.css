@@ -1,0 +1,67 @@
+.footer {
+  --ifm-footer-title-color: var(--site-ink);
+  --ifm-footer-link-color: var(--site-muted);
+  --ifm-footer-link-hover-color: var(--site-link);
+  padding: 0;
+  border-top: 1px solid var(--jgc-border);
+  color: var(--site-muted);
+  background: linear-gradient(112deg, #edf3ff, #f5f5ff 52%, #e8f8f4);
+  font-size: 14px;
+}
+[data-theme='dark'] .footer { background: linear-gradient(112deg, #19253c, #1b2036 52%, #132c30); }
+.inner { width: var(--site-width); margin-inline: auto; }
+.grid {
+  display: grid;
+  grid-template-columns: minmax(225px, 1fr) 2fr;
+  gap: 28px;
+  padding: 38px 0 28px;
+}
+.identity p { margin: 12px 0 0; letter-spacing: .035em; }
+.identity :global(.navbar__brand) { width: fit-content; }
+.grid :global(.footer__links) {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin: 0;
+}
+.grid :global(.footer__col) { padding: 0; }
+.grid :global(.footer__title) { margin: 0 0 8px; font-size: 15px; font-weight: 650; }
+.grid :global(.footer__link-item) {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  min-height: 34px;
+  line-height: 1.5;
+}
+.grid a:hover, .bottom a:hover { text-decoration: none; color: var(--site-link); }
+.grid :global(.footer__link-item) svg { width: 13px; height: 13px; }
+.bottom, .top { display: flex; align-items: center; }
+.bottom {
+  justify-content: space-between;
+  border-top: 1px solid var(--jgc-border);
+  padding: 12px 0;
+  font-size: 13px;
+}
+.top {
+  gap: 6px;
+  padding: 0 12px;
+  min-height: 40px;
+  color: var(--site-link);
+  font-weight: 600;
+  border-radius: 11px;
+}
+.top:hover { background: var(--jgc-surface-glass); }
+@media (max-width: 800px) {
+  .inner { width: calc(100% - 40px); }
+  .grid { grid-template-columns: 1fr; padding: 24px 0 16px; gap: 24px; }
+  .grid :global(.footer__links) { gap: 10px; grid-template-columns: 1fr 1fr auto; }
+  .grid :global(.footer__link-item), .top { min-height: 44px; }
+  .grid :global(.footer__title) { margin-bottom: 2px; }
+  .top { padding-inline: 5px; }
+  .identity p { margin: 5px 0 0; }
+  .bottom { padding: 8px 0; }
+}
+@media (max-width: 365px) {
+  .inner { width: calc(100% - 32px); }
+  .grid :global(.footer__links) { font-size: 13px; }
+}

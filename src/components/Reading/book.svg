@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 182" fill="none">
+  <defs>
+    <linearGradient id="cloth" x2=".7" y2="1">
+      <stop stop-color="#94aeff"/><stop offset=".65" stop-color="#6279e4"/><stop offset="1" stop-color="#5154c8"/>
+    </linearGradient>
+    <linearGradient id="sheet" x2=".98" y2=".17">
+      <stop stop-color="#ffffff"/><stop offset=".76" stop-color="#f7f9ff"/><stop offset="1" stop-color="#d1dfff"/>
+    </linearGradient>
+    <linearGradient id="mint" x2=".7" y2=".95">
+      <stop stop-color="#9ff4de"/><stop offset="1" stop-color="#35bfa3"/>
+    </linearGradient>
+    <path id="star" d="M0-11Q1-1 10 0 1 1 0 11-1 1-10 0-1-1 0-11Z"/>
+    <path id="cover" d="M-100-44Q-101-52-92-53Q-38-64 0-42Q38-64 92-53Q101-52 100-44L97 49Q96 57 87 55Q40 47 7 62Q0 65-7 62Q-40 47-87 55Q-96 57-97 49Z"/>
+  </defs>
+  <ellipse cx="177" cy="94" rx="157" ry="52" transform="rotate(-12 177 94)"
+    stroke="#788ace" stroke-opacity=".52" stroke-dasharray="4 6" stroke-width="1.3"/>
+  <circle cx="47" cy="88" r="3" fill="#67c8b3"/>
+  <circle cx="300" cy="114" r="4" fill="#92a4ee"/>
+  <use href="#star" transform="translate(77 40)" fill="#7d90ed"/>
+  <use href="#star" transform="translate(291 35) scale(.72)" fill="#50c7ad"/>
+  <use href="#star" transform="translate(93 150) scale(.62)" fill="#9086eb"/>
+  <g transform="translate(179 92) rotate(-8) scale(.93)">
+    <use href="#cover" y="5" fill="#424db4"/>
+    <use href="#cover" fill="url(#cloth)" stroke="#d8e9ff" stroke-width="1.5"/>
+    <path d="M-89-45Q-37-55 0-35Q37-55 89-45V46Q34 34 0 54Q-34 34-89 46Z" fill="#b9cbfa"/>
+    <path d="M-85-52Q-36-65 0-41V49Q-33 27-85 39Z" fill="url(#sheet)"/>
+    <path d="M-85-52Q-36-65 0-41V49Q-33 27-85 39Z" fill="url(#sheet)" transform="scale(-1 1)"/>
+    <path d="M-66-33q19-4 39 3" stroke="#6a83de" stroke-width="7" stroke-linecap="round"/>
+    <path d="M-66-13q27-4 48 5M-66 1q27-4 48 5M-66 15q22-3 33 1M17-9q21-9 49-6M17 5q21-9 49-6M17 19q19-8 32-7"
+      stroke="#bccbf5" stroke-width="5" stroke-linecap="round"/>
+    <path d="M44-56q12-2 25 0v52L56-14 44-4Z" fill="#259d8a"/>
+    <path d="M42-57q12-2 25 0v49L54-18 42-8Z" fill="url(#mint)"/>
+  </g>
+</svg>

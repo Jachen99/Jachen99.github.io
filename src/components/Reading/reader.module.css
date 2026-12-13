@@ -1,0 +1,160 @@
+.bar {
+  position: sticky;
+  top: var(--ifm-navbar-height);
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin: 0 calc(-1 * var(--gutter)) 24px;
+  padding: 5px calc(var(--gutter) - 9px);
+  color: var(--ink);
+  background: var(--paper);
+  border-radius: 18px 18px 0 0;
+  border-bottom: 1px solid var(--line);
+}
+
+:global(html[data-has-hydrated='false']) .bar { display: none; }
+
+.bar button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 8px;
+  color: inherit;
+  font: 600 14px/1.4 var(--ifm-font-family-base);
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.bar button:is(:hover, [aria-pressed='true'], [aria-expanded='true']):enabled {
+  color: var(--link);
+  background: var(--pale);
+}
+.bar button:focus-visible { outline: 2px solid var(--jgc-accent-strong); }
+.bar button:disabled { opacity: .4; cursor: default; }
+.bar .size { font-weight: 450; font-variant-numeric: tabular-nums; }
+.bar .copy { margin-left: auto; min-width: 78px; }
+.bar .contentsButton { display: none; }
+[data-focused='true'] .bar .contentsButton { display: inline-flex; }
+.bar .focusButton { margin-left: 12px; position: relative; }
+.bar .focusButton::before {
+  position: absolute;
+  content: '';
+  width: 1px;
+  height: 17px;
+  background: var(--line);
+  left: -8px;
+}
+.bar .copy { color: var(--link); }
+
+.progress {
+  position: absolute;
+  inset: auto 0 -1px;
+  height: 3px;
+  pointer-events: none;
+}
+.progress span {
+  display: block;
+  height: 100%;
+  border-radius: 6px;
+  background: linear-gradient(90deg, var(--jgc-accent), var(--jgc-accent-strong));
+}
+
+.panel {
+  position: absolute;
+  inset: calc(100% + 5px) 0 auto;
+  overscroll-behavior: contain;
+  display: block;
+  max-height: min(54vh, 24rem);
+  overflow: auto;
+  padding: 12px;
+  border: 1px solid var(--jgc-border);
+  border-radius: 12px;
+  background: var(--paper);
+  box-shadow: var(--jgc-shadow-hover);
+  font-size: .9rem;
+}
+.panel a { display: block; padding-block: 10px; }
+.panel input {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 10px;
+  font-size: 16px;
+  color: inherit;
+  background: var(--jgc-surface);
+  border: 1px solid var(--jgc-border-strong);
+  border-radius: 6px;
+}
+
+.text :global(.markdown) {
+  font-size: var(--reader-size);
+  padding-top: 1px;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.text :is(h1, h2, h3, h4, h5, h6, [id]) {
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 68px);
+}
+.text :is(img, video, iframe, table) { max-width: 100%; }
+.text pre { overflow-x: auto; overflow-wrap: normal; }
+
+.text :global(.markdown) > :first-child { margin-top: 0; }
+.text :global(.markdown) :is(h1, h2, h3, h4) {
+  color: var(--ink);
+  letter-spacing: -.01em;
+  line-height: 1.5;
+}
+.text :global(.markdown) h2 {
+  font-size: 1.53em;
+  margin: 1.7em 0 .75em;
+}
+.text :global(.markdown) h3 { font-size: 1.24em; margin: 1.65em 0 .8em; }
+.text :global(.markdown) h4 { font-size: 1.1em; }
+.text :global(.markdown) :is(ul, ol) { padding-left: 1.45em; }
+.text :global(.markdown) blockquote {
+  padding: 14px 18px;
+  border-left: 3px solid var(--jgc-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--jgc-soft-bg);
+  color: var(--ink);
+}
+.text :global(.markdown) :not(pre) > code {
+  font-size: .9em;
+  border: 0;
+  border-radius: 5px;
+  color: var(--link);
+  background: var(--pale);
+}
+.text :global(.markdown) img { border-radius: 10px; }
+.text :global(.markdown) :global(.theme-code-block) {
+  font-size: .9em;
+  border-radius: 12px;
+  box-shadow: none;
+  border: 1px solid var(--line);
+}
+.text :global(.markdown) table { overflow-x: auto; font-size: .94em; }
+.text :global(.markdown) table thead { background: var(--pale); }
+.text :global(.markdown) :is(th, td) { padding: .55em .8em; }
+.text :global(.markdown) a { color: var(--link); }
+:global(html[data-has-hydrated='false']) .text { padding-top: 24px; }
+
+@media (max-width: 996px) {
+  .bar .focusButton { display: none; }
+  .bar .contentsButton { display: inline-flex; }
+}
+@media (max-width: 620px) {
+  .bar { padding: 4px 6px; margin-bottom: 18px; }
+  .bar button { gap: 5px; padding-inline: 6px; font-size: 13px; }
+  .text :global(.markdown) h2 { font-size: 1.32em; }
+  .text :global(.markdown) h3 { font-size: 1.14em; }
+}
+@media (max-width: 365px) {
+  .bar { gap: 0; }
+  .bar .copy svg { display: none; }
+}
